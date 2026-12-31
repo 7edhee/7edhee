@@ -11,7 +11,7 @@
 ★━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━★
 
 > ### ⚙️ Mastered languages: 
-![Typing SVG](https://readme-typing-svg.herokuapp.com?color=F7007A&duration=500&lines=js,;python,;php,;html-css,;javascript,;cpp,;c,;react.js,;sql,;shell,;typesript,;dart)
+![Typing SVG](https://readme-typing-svg.herokuapp.com?color=F7007A&duration=500&lines=js,;python,;php,;html-css,;javascript,;cpp,;c,;react.js,;sql,;shell,;typesript,;dart,;kotlin,;java,;)
 ★━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━★
 
 > ### 👉 Skills: 
